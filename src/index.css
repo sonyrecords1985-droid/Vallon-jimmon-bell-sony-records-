@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: black;
+  color: white;
+}
+button {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: gold;
+  color: black;
+  font-weight: bold;
+}
+.card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,215,0,0.2);
+  padding: 16px;
+  border-radius: 16px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+.hero {
+  height: 80vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background-image:url('https://images.unsplash.com/photo-1511379938547-c1f69419868d');
+  background-size:cover;
+  background-position:center;
+}
+.overlay {
+  background: rgba(0,0,0,0.7);
+  padding:40px;
+  border-radius:20px;
+}
